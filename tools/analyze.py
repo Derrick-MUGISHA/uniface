@@ -27,6 +27,8 @@ from uniface.detection import RetinaFace
 from uniface.recognition import ArcFace
 
 
+import utils.transport
+import utils.session
 def face_card(face) -> Card | None:
     """Card content from a FaceAnalyzer result (emotion and/or age + gender)."""
     demo = f'{face.sex}, Age {face.age}' if face.age is not None and face.sex is not None else None
